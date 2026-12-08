@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Turn these approved profile facts into a baseline resume.",
+    "Draft an experience section using only my confirmed profile rows.",
+    "Use this normalized LinkedIn profile to draft a source-backed resume."
+  ],
+  "should_not_trigger": [
+    "Guess results to make these bullets more impressive.",
+    "Upload my resume to LinkedIn.",
+    "Write a cover letter for this position."
+  ]
+}

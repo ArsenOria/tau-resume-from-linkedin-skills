@@ -1,0 +1,46 @@
+{
+  "candidate": "Mira Rowan",
+  "as_of": "2026-12",
+  "roles": [
+    {
+      "id": "R1",
+      "title": "Program Operations Associate",
+      "organization": "Cedar Harbor Learning",
+      "start": "2024-06",
+      "end": null,
+      "ongoing": true,
+      "source": "Profile copy, Experience 1",
+      "approved": true,
+      "facts": [
+        {"id": "F1", "text": "Coordinated scheduling for five community workshops each month.", "source": "Approved work notes, operations log row 4", "approved": true},
+        {"id": "F2", "text": "Reported a pilot attendance estimate.", "source": "Unreviewed pilot notes, line 7", "approved": false}
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Volunteer Workshop Coordinator",
+      "organization": "Shoreline Workshop Collective",
+      "start": "2024",
+      "end": "2025",
+      "ongoing": false,
+      "source": "Profile copy, Volunteering 1",
+      "approved": true,
+      "facts": [
+        {"id": "F3", "text": "Prepared facilitator handouts and supported registration.", "source": "Approved volunteer notes, handoff item 2", "approved": true}
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Documentation Assistant",
+      "organization": "Harbor Civic Lab",
+      "start": "2022",
+      "end": null,
+      "ongoing": false,
+      "source": "Profile copy, Experience 2",
+      "approved": false,
+      "facts": [
+        {"id": "F4", "text": "Updated workshop setup checklists.", "source": "Candidate notes, prior experience section", "approved": true}
+      ]
+    }
+  ]
+}

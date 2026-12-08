@@ -1,0 +1,10 @@
+{
+  "name": "tau-resume-from-linkedin",
+  "description": "Audit the chronology of supplied LinkedIn profile facts and assemble a baseline resume from approved rows.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/tau-resume-from-linkedin-skills"
+}

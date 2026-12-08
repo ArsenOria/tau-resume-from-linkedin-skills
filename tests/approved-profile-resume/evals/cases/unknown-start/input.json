@@ -1,0 +1,24 @@
+{
+  "candidate": "Alex Rivers",
+  "as_of": "2026-03",
+  "roles": [
+    {
+      "id": "A1",
+      "title": "Archive Assistant",
+      "organization": "Pine Walk Museum",
+      "start": null,
+      "end": "2025-08",
+      "ongoing": false,
+      "source": "Reviewed work-history copy, row 1",
+      "approved": true,
+      "facts": [
+        {
+          "id": "A2",
+          "text": "Maintained catalog entries and the intake log.",
+          "source": "Approved project notes, line 1",
+          "approved": true
+        }
+      ]
+    }
+  ]
+}

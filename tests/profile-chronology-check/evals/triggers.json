@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Check the start and end dates in my normalized LinkedIn profile.",
+    "Are any of these supplied roles likely to overlap?",
+    "Which employment dates should I verify before drafting a resume?"
+  ],
+  "should_not_trigger": [
+    "Find open roles on LinkedIn.",
+    "Tailor a resume to this target job description.",
+    "Write a cold message to the hiring manager."
+  ]
+}

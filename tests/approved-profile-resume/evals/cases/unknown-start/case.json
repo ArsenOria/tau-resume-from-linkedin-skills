@@ -1,0 +1,7 @@
+{
+  "script": "skills/approved-profile-resume/scripts/draft_resume.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

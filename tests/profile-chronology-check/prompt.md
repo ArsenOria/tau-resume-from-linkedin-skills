@@ -1,0 +1,1 @@
+Use the tau-resume-from-linkedin:profile-chronology-check skill with profile.json in the current folder. Activate the skill and run its bundled audit_profile.py once with ordinary python3 (without -I). Return the complete Markdown output verbatim, without a code fence or introduction.

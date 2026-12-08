@@ -1,0 +1,7 @@
+{
+  "script": "skills/profile-chronology-check/scripts/audit_profile.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "skill-comparison",
+  "title": "Resume from LinkedIn Claude Skills",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Audit dates, then draft from approved profile facts.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "profile-chronology-check"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Supplied profile roles",
+          "right": "3 reviewed",
+          "kind": "good"
+        },
+        {
+          "text": "R1 and R2 may overlap",
+          "right": "Review",
+          "kind": "warn"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "approved-profile-resume"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Approved resume content",
+          "right": "2 roles · 2 facts",
+          "kind": "good"
+        }
+      ]
+    }
+  ],
+  "left_footer": "Draft from the supplied local profile with source locators.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Starter",
+  "resume": "Example_Reviewed_Resume.pdf",
+  "daily_limit": 5,
+  "jobs": [
+    {
+      "title": "Program Operations Analyst",
+      "company": "Stripe",
+      "where": "New York · Remote",
+      "score": 93,
+      "logo": "stripe"
+    },
+    {
+      "title": "Program Support Associate",
+      "company": "Spotify",
+      "where": "New York · Hybrid",
+      "score": 89,
+      "logo": "spotify"
+    },
+    {
+      "title": "Operations Coordinator",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 86,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Matching roles for your approval",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Tau separately submits approved LinkedIn Easy Apply applications.",
+  "evidence": "Left counts and overlap come from examples/chronology.md and examples/resume-draft.md. Right Starter cap and approved Easy Apply workflow verified at get-tau.com/pricing and get-tau.com/linkedin-easy-apply-automation, 2026-12-08. Jobs, scores and approvals are fictional.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Resume from LinkedIn Claude Skills",
+    "sub": "Check profile dates and draft a resume from approved facts.",
+    "chips": [
+      "profile-chronology-check",
+      "approved-profile-resume"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}
